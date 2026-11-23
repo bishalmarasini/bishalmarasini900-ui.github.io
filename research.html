@@ -1,187 +1,184 @@
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Research · Bishal Marasini</title>
+
 <meta name="description" content="Research and design projects by Bishal Marasini in aircraft and UAV engineering.">
-<link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
-<link rel="shortcut icon" href="favicon/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
+
+
+
+
+
+
+
+
+
 <link rel="manifest" href="favicon/site.webmanifest" />
+
 <meta name="theme-color" content="#07080B">
+
 <meta property="og:type" content="website">
+
 <meta property="og:title" content="Research · Bishal Marasini">
+
 <meta property="og:description" content="Research and design projects by Bishal Marasini in aircraft and UAV engineering.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
+
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="css/style.css">
-</head>
+
+<link rel="stylesheet" href="css/redesign.css">
+
+<link rel="stylesheet" href="css/dynamic.css">
+<link rel="stylesheet" href="css/refinement.css"><link rel="stylesheet" href="css/themes.css"><script src="js/theme.js"></script><link rel="stylesheet" href="css/portfolio-polish.css"><link rel="apple-touch-icon" href="favicon/airplane-180.png"><link rel="icon" type="image/svg+xml" href="favicon/airplane-round.svg"><link rel="stylesheet" href="css/spec-tables.css"></head>
+
 <body data-page="research">
 
+
+
 <nav class="nav">
+
   <a class="nav-brand" href="index.html">
+
     <span class="nav-brand-name">Bishal Marasini</span>
+
     <span class="nav-brand-sub">Aerospace Engineer. Aircraft Designer. Aspiring Researcher.</span>
+
   </a>
-  <div class="nav-right">
+
+  <div class="nav-right"><button class="theme-switch" type="button" aria-label="Switch to light theme"><span aria-hidden="true">☀</span><span class="theme-label">Light</span></button>
+
     <div class="nav-links" id="navLinks">
+
       <a href="index.html" data-page="home" data-num="01">HOME</a>
+
       <a href="about.html" data-page="about" data-num="02">ABOUT</a>
+
       <a href="research.html" data-page="research" data-num="03">RESEARCH</a>
+
+
       <a href="skills.html" data-page="skills" data-num="04">SKILLS</a>
+
       <a href="contact.html" data-page="contact" data-num="05">CONTACT</a>
+
       <div class="nav-indicator" id="navIndicator"></div>
+
     </div>
+
     <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobileDrawer"><span></span><span></span><span></span></button>
+
   </div>
+
 </nav>
+
+
 
 <dialog class="mobile-drawer" id="mobileDrawer" aria-labelledby="drawerTitle">
+
   <div class="drawer-head"><h2 id="drawerTitle">Navigation</h2><button class="drawer-close" type="button" aria-label="Close navigation" autofocus>&times;</button></div>
+
   <nav class="drawer-links" aria-label="Mobile navigation">
+
   <a href="index.html" data-page="home" data-num="01">HOME</a>
+
   <a href="about.html" data-page="about" data-num="02">ABOUT</a>
+
   <a href="research.html" data-page="research" data-num="03">RESEARCH</a>
+
+
   <a href="skills.html" data-page="skills" data-num="04">SKILLS</a>
+
   <a href="contact.html" data-page="contact" data-num="05">CONTACT</a>
+
 </nav>
+
 </dialog>
 
-<main>
 
-<section id="research" class="page">
-  <div class="sec-head">
-    <h2 class="sec-title">Research &amp; Design</h2>
-  </div>
 
-  <div class="research-category reveal">
-    <h3 class="cat-heading">Computational Fluid Dynamics</h3>
-    <div class="research-grid">
-      <div class="research-card reveal">
-        <span class="research-year mono">FOSSEE, IIT BOMBAY <span class="exp-status">Ongoing</span></span>
-        <h4 class="research-title">CFD Simulation of the Supersonic Inlet of a Scramjet Engine</h4>
-        <p class="research-desc">I am reproducing a Mach 5 inlet-isolator in OpenFOAM as part of my FOSSEE internship. I am currently comparing coarse, medium, and fine meshes before completing validation against the reference paper.</p>
-        <div class="tag-row"><span class="tag">OpenFOAM</span><span class="tag">blockMesh</span><span class="tag">ParaView</span></div>
-        <a class="research-readmore mono" href="research/scramjet-inlet.html">READ MORE &rarr;</a>
-      </div>
-    </div>
-  </div>
+<a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div class="research-category reveal">
-    <h3 class="cat-heading">Thesis</h3>
-    <div class="research-grid">
-      <div class="research-card reveal">
-        <div class="research-thumb has-image"><img src="images/research/crop-health-thumb.jpg" alt="Aerial view of the experimental maize plots" loading="lazy"></div>
-        <span class="research-year mono">2025&ndash;2026</span>
-        <h4 class="research-title">UAV Aerial Mapping for Crop Health Monitoring</h4>
-        <p class="research-desc">A drone-based study of maize nutrient status. We flew a DJI Phantom 4 Pro over a fertilizer trial in Chitwan, built orthomosaics, compared six RGB vegetation indices with SPAD readings and trained a Random Forest classifier that reached 91.6% accuracy.</p>
-        <div class="tag-row"><span class="tag">JMP Pro</span><span class="tag">Python</span><span class="tag">DroneDeploy</span><span class="tag">QGIS</span></div>
-        <a class="research-readmore mono" href="research/crop-health-monitoring.html">READ MORE &rarr;</a>
-      </div>
-    </div>
-  </div>
+<main id="main-content"><section class="research-intro"><div><h1>Research &amp; projects.</h1><p>My work in aircraft design, aerodynamics, CFD, and UAV systems.</p></div><a class="research-spotlight" href="research/scramjet-inlet.html"><img src="assets/media/scramjet-coarse-mesh-poster.jpg" alt="Scramjet inlet simulation"><span>Inside a Mach 5 inlet <b>↗</b></span></a></section><section class="project-library" aria-label="Research projects"><div class="library-toolbar"><div class="project-filters" role="group" aria-label="Filter projects"><button type="button" data-filter="All" aria-pressed="true">All</button><button type="button" data-filter="Aircraft design" aria-pressed="false">Aircraft design</button><button type="button" data-filter="CFD" aria-pressed="false">CFD</button><button type="button" data-filter="Optimization" aria-pressed="false">Optimization</button><button type="button" data-filter="UAV systems" aria-pressed="false">UAV systems</button></div><p id="project-count" aria-live="polite">7 projects</p></div><div class="lab-grid"><article class="lab-card" data-category="Aircraft design"><a href="research/sky-yak.html"><div class="lab-image"><img src="images/research/sky-yak-display.png" alt="Sky-Yak project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">Aircraft design</p><h2>Sky-Yak</h2><p>A 19-seat aircraft for Himalayan airstrips.</p><span class="read-case">Explore project ↗</span></div></a></article><article class="lab-card" data-category="CFD"><a href="research/scramjet-inlet.html"><div class="lab-image"><img src="assets/media/scramjet-coarse-mesh-poster.jpg" alt="Inside a Mach 5 inlet project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">CFD</p><h2>Inside a Mach 5 inlet</h2><p>Following supersonic flow through an inlet and isolator.</p><span class="read-case">Explore project ↗</span></div></a></article><article class="lab-card" data-category="Optimization"><a href="research/airfoil-optimization.html"><div class="lab-image"><img src="images/research/airfoil-thumb.jpg" alt="Searching for a better airfoil project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">Optimization</p><h2>Searching for a better airfoil</h2><p>Multi-objective airfoil design with NSGA-II and XFOIL.</p><span class="read-case">Explore project ↗</span></div></a></article><article class="lab-card" data-category="Aircraft design"><a href="research/hawkeye.html"><div class="lab-image"><img src="images/research/hawkeye-thumb.jpg" alt="Hawkeye project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">Aircraft design</p><h2>Hawkeye</h2><p>A conceptual fixed-wing UAV for wildlife surveillance.</p><span class="read-case">Explore project ↗</span></div></a></article><article class="lab-card" data-category="UAV systems"><a href="research/crop-health-monitoring.html"><div class="lab-image"><img src="images/research/crop-health-thumb.jpg" alt="A different view of agriculture project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">UAV systems</p><h2>A different view of agriculture</h2><p>UAV RGB mapping and machine learning for crop monitoring.</p><span class="read-case">Explore project ↗</span></div></a></article><article class="lab-card" data-category="UAV systems"><a href="research/autonomous-delivery.html"><div class="lab-image"><img src="images/research/delivery-flightpath.png" alt="From waypoint to delivery project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">UAV systems</p><h2>From waypoint to delivery</h2><p>An autonomous quadcopter delivery mission using PX4.</p><span class="read-case">Explore project ↗</span></div></a></article><article class="lab-card" data-category="Aircraft design"><a href="research/wooden-aircraft-model.html"><div class="lab-image"><img src="images/research/wooden-model-thumb.jpg" alt="From CAD to a flying form project" loading="lazy"><span class="open-project" aria-hidden="true">↗</span></div><div class="lab-copy"><p class="project-category">Aircraft design</p><h2>From CAD to a flying form</h2><p>Design and construction of a Grumman F3F scale model.</p><span class="read-case">Explore project ↗</span></div></a></article></div></section></main>
 
-  <div class="research-category reveal">
-    <h3 class="cat-heading">Aircraft Design</h3>
-    <div class="research-grid">
-      <div class="research-card reveal">
-        <div class="research-thumb is-light"><img src="images/research/sky-yak-display.png" alt="Sky Yak top view" loading="lazy"></div>
-        <span class="research-year mono">2025</span>
-        <h4 class="research-title">Sky-Yak: 19-Seat STOL Aircraft</h4>
-        <p class="research-desc">Design of a 19-seat STOL aircraft for Himalayan airstrips, from sizing and stability analysis to simulator flight tests, ending with a Cooper-Harper rating of 4.</p>
-        <div class="tag-row"><span class="tag">XFLR5</span><span class="tag">Plane Maker</span><span class="tag">X-Plane</span><span class="tag">MATLAB</span></div>
-        <a class="research-readmore mono" href="research/sky-yak.html">READ MORE &rarr;</a>
-      </div>
-      <div class="research-card reveal">
-        <div class="research-thumb is-light"><img src="images/research/wooden-model-thumb.jpg" alt="CATIA design of the Grumman F3F biplane scale model" loading="lazy"></div>
-        <span class="research-year mono">2024</span>
-        <h4 class="research-title">Grumman F3F Biplane Scale Model</h4>
-        <p class="research-desc">A 1:10 scale Grumman F3F biplane modeled in CATIA, checked in XFLR5, laser cut from plywood and assembled by hand.</p>
-        <div class="tag-row"><span class="tag">CATIA</span><span class="tag">XFLR5</span><span class="tag">Laser Cutting</span></div>
-        <a class="research-readmore mono" href="research/wooden-aircraft-model.html">READ MORE &rarr;</a>
-      </div>
-    </div>
-  </div>
 
-  <div class="research-category reveal">
-    <h3 class="cat-heading">UAV</h3>
-    <div class="research-grid">
-      <div class="research-card reveal">
-        <div class="research-thumb has-image"><img src="images/research/hawkeye-thumb.jpg" alt="Hawkeye UAV render" loading="lazy"></div>
-        <span class="research-year mono">2024</span>
-        <h4 class="research-title">Hawkeye: Wildlife Surveillance UAV</h4>
-        <p class="research-desc">A twin-engine UAV designed to stay in the air for more than 24 hours over protected areas, with a conceptual camera payload and stability checked in the X-Plane simulator.</p>
-        <div class="tag-row"><span class="tag">XFLR5</span><span class="tag">Plane Maker</span><span class="tag">X-Plane</span><span class="tag">MATLAB</span></div>
-        <a class="research-readmore mono" href="research/hawkeye.html">READ MORE &rarr;</a>
-      </div>
-      <div class="research-card reveal">
-        <div class="research-thumb has-image"><img src="images/research/delivery-flightpath.png" alt="Logged autonomous delivery flight path" loading="lazy" style="object-fit:contain; background:#fff;"></div>
-        <span class="research-year mono">2024</span>
-        <h4 class="research-title">Autonomous Delivery Using Quadcopter</h4>
-        <p class="research-desc">A quadcopter that flies a delivery mission on its own, drops its payload with a servo at a set waypoint and returns to land. Built on a Pixhawk 4 running PX4.</p>
-        <div class="tag-row"><span class="tag">Pixhawk 4</span><span class="tag">PX4</span><span class="tag">QGroundControl</span></div>
-        <a class="research-readmore mono" href="research/autonomous-delivery.html">READ MORE &rarr;</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="research-category reveal">
-    <h3 class="cat-heading">Optimization</h3>
-    <div class="research-grid">
-      <div class="research-card reveal">
-        <div class="research-thumb is-light"><img src="images/research/airfoil-thumb.jpg" alt="Optimized airfoil overlaid on three parent airfoils" loading="lazy"></div>
-        <span class="research-year mono">2026 &middot; LOCUS RESEARCH SYMPOSIUM</span>
-        <h4 class="research-title">Multi-Objective Airfoil Optimization Using NSGA-II</h4>
-        <p class="research-desc">A genetic algorithm that designs airfoils for small UAVs. It improved peak L/D by 33.8% over the best of three parent airfoils and produced 15 Pareto-optimal designs.</p>
-        <div class="tag-row"><span class="tag">Python</span><span class="tag">XFOIL</span><span class="tag">NSGA-II</span><span class="tag">CST</span></div>
-        <a class="research-readmore mono" href="research/airfoil-optimization.html">READ MORE &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-</main>
 
 <footer class="site-footer">
+
   <div class="footer-col footer-brand">
+
     <div class="footer-name">Bishal Marasini</div>
+
     <div class="footer-tag mono">Aerospace Engineer / Aircraft &amp; UAV Systems</div>
+
     <div class="footer-copy mono">© 2026 Bishal Marasini. All rights reserved.</div>
+
   </div>
 
-  <div class="footer-col footer-nav">
-    <div class="footer-heading mono">SECTIONS</div>
-    <a href="about.html">About</a>
-    <a href="research.html">Research</a>
-    <a href="skills.html">Skills</a>
-    <a href="contact.html">Contact</a>
-  </div>
+
+
+  
+
+
 
   <div class="footer-col footer-contact">
+
     <div class="footer-heading mono">CONTACT</div>
+
     <a href="mailto:bishalmarasini900@gmail.com" class="footer-contact-link">bishalmarasini900@gmail.com</a>
+
     <a href="tel:+9779862900233" class="footer-contact-link">+977 986 290 0233</a>
+
     <span class="footer-contact-link" style="color:var(--ink-dim);">Kathmandu, Nepal</span>
+
     <div class="footer-social">
+
       <a href="https://www.linkedin.com/in/bishal-marasini-6b39b8281/" target="_blank" rel="noopener" aria-label="LinkedIn">
+
         <svg viewBox="0 0 24 24" stroke-width="1.6"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H18v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9V21H10z"/></svg>
+
       </a>
+
       <a href="https://github.com/bishalmarasini900-ui" target="_blank" rel="noopener" aria-label="GitHub">
+
     <svg viewBox="0 0 24 24" stroke-width="1.6"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
+
       </a>
+
       <a href="https://www.instagram.com/bishal_verse/" target="_blank" rel="noopener" aria-label="Instagram">
+
         <svg viewBox="0 0 24 24" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+
       </a>
+
       <a href="https://www.facebook.com/bishal.marasini.522068/" target="_blank" rel="noopener" aria-label="Facebook">
+
         <svg viewBox="0 0 24 24" stroke-width="1.6"><path d="M15 8h2V4h-2c-2.2 0-4 1.8-4 4v2H9v4h2v8h4v-8h2.5l.5-4H15V8c0-.5.5-1 1-1"/></svg>
+
       </a>
+
     </div>
+
   </div>
+
 </footer>
 
+
+
 <script src="js/main.js"></script>
+
+<script src="js/dynamic.js" defer></script>
 </body>
+
 </html>
+
